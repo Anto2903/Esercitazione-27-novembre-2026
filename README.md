@@ -1,0 +1,1 @@
+# Esercitazione-27-novembre-2026
